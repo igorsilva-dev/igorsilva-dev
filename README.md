@@ -11,7 +11,7 @@ Committed to delivering automation and efficiency to enhance system reliability 
 💡 **Key Strengths**:  
 ✅ Expertise in **AWS**, **Kubernetes**, **CI/CD**, and **DevOps** practices.  
 ✅ Experience with **microservices** architecture  
-✅ Strong knowledge of **AWS** (Lambda, API Gateway, EKS, S3, SQS, EventBridge, IAM) 
+✅ Strong knowledge of **AWS** (Lambda, API Gateway, EKS, S3, SQS, EventBridge, IAM)  
 ✅ Proficient in implementing **CI/CD pipelines** (GitHub Actions, Jenkins, CodePipeline, Argo CD)  
 ✅ Agile methodologies: **Scrum/Kanban**, **Jira**, **Confluence**  
 
