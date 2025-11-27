@@ -32,12 +32,9 @@ Committed to delivering automation and efficiency to enhance system reliability 
 <a href="https://www.terraform.io/" title="Terraform"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Terraform-Dark.svg" alt="Terraform" width="21px" height="21px"></a>
 <a href="https://www.docker.com/" title="Docker"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/docker-icon.svg" alt="Docker" width="21px" height="21px"></a>
 <a href="https://kubernetes.io/" title="Kubernetes"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/kubernetes.svg" alt="Kubernetes" width="21px" height="21px"></a>
-<a href="https://helm.sh/" title="Helm"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/helm.svg" alt="Helm" width="21px" height="21px"></a>
-
 <a href="https://www.jenkins.io/" title="Jenkins"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/jenkins.svg" alt="Jenkins" width="21px" height="21px"></a>
 <a href="https://prometheus.io/" title="Prometheus"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/prometheus.svg" alt="Prometheus" width="21px" height="21px"></a>
 <a href="https://grafana.com/" title="Grafana"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/grafana.svg" alt="Grafana" width="21px" height="21px"></a>
-
 <a href="https://code.visualstudio.com/" title="VS Code"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/visual-studio-code.svg" alt="VS Code" width="21px"></a>
 
 ###
