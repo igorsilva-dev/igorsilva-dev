@@ -29,7 +29,7 @@ Committed to delivering automation and efficiency to enhance system reliability 
 <a href="https://git-scm.com/" title="Git"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/git-icon.svg" alt="Git" width="21px" height="21px"></a>
 <a href="https://github.com/" title="GitHub"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/github-icon.svg" alt="GitHub" width="21px" height="21px"></a>
 <a href="https://aws.amazon.com" title="AWS"><img src="https://raw.githubusercontent.com/tomchen/stack-icons/634d5c036a2a7ca0115c94ab2ce86c7e79e01e13/logos/aws.svg" alt="AWS" width="21px" height="21px"></a>
-<a href="https://www.terraform.io/" title="Terraform"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/terraform-icon.svg" alt="Terraform" width="21px" height="21px"></a>
+<a href="https://www.terraform.io/" title="Terraform"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Terraform-Dark.svg" alt="Terraform" width="21px" height="21px"></a>
 <a href="https://opentofu.org/" title="OpenTofu"><img src="https://avatars.githubusercontent.com/u/151735033?s=200&v=4" alt="OpenTofu" width="21px" height="21px"></a>
 <a href="https://www.docker.com/" title="Docker"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/docker-icon.svg" alt="Docker" width="21px" height="21px"></a>
 <a href="https://kubernetes.io/" title="Kubernetes"><img src="https://github.com/tomchen/stack-icons/blob/master/logos/kubernetes.svg" alt="Kubernetes" width="21px" height="21px"></a>
